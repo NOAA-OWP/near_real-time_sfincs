@@ -182,7 +182,7 @@ pandas==2.2.2
     #   xarray
 partd==1.4.2
     # via dask
-pillow==10.4.0
+pillow==12.3.0
     # via
     #   hydromt-sfincs
     #   matplotlib
